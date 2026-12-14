@@ -1,16 +1,17 @@
 import os
 
 TEXT = (
-    "FORMULA: Studio e-commerce photo of [PRODUCT: matte black ceramic mug] "
-    "on [SURFACE: pale oak table], [BACKGROUND: seamless warm-white backdrop], "
-    "[LIGHTING: large softbox left, gentle fill right, soft shadow], "
-    "[ANGLE: eye-level three-quarter view], [LENS: 85mm, f/8, sharp front-to-back], "
-    "[FRAMING: centered, product fills 70% frame, square crop], "
-    "[STYLE: clean minimal, true color, no props, no text].\n"
-    "EXAMPLE: Studio e-commerce photo of matte black ceramic mug on pale oak table, "
-    "seamless warm-white backdrop, large softbox left, gentle fill right, soft shadow, "
-    "eye-level three-quarter view, 85mm, f/8, sharp front-to-back, centered, product "
-    "fills 70% frame, square crop, clean minimal, true color, no props, no text."
+    "FORMULA (swap PRODUCT only): E-commerce studio photo of "
+    "[PRODUCT=name+material+colour, e.g. matte black ceramic mug] "
+    "on [SURFACE: oak table], [BACKGROUND: seamless white backdrop], "
+    "[LIGHTING: 2:1, softbox 45° left, fill right, soft shadow], "
+    "[ANGLE: eye-level three-quarter, 30° turn], [LENS: 85mm f/8, sharp front-to-back], "
+    "[FRAMING: centered, fills 70%, square crop], "
+    "[STYLE: minimal, 5500K true colour, no hands/props/text/watermark].\n"
+    "EXAMPLE: E-commerce studio photo of matte black ceramic mug on oak table, "
+    "seamless white backdrop, 2:1 lighting, softbox 45° left, fill right, soft shadow, "
+    "eye-level three-quarter, 30° turn, 85mm f/8, sharp front-to-back, centered, "
+    "fills 70%, square crop, minimal, 5500K true colour, no hands, props, text or watermark."
 )
 
 
